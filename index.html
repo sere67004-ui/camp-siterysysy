@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Детский лагерь "Солнечный" | Лето, друзья и приключения!</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Balsamiq+Sans:wght@400;700&family=Comfortaa:wght@400;700&family=Fredoka+One&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Фон с летающими бабочками -->
+    <div class="butterflies-container" id="butterflies-container"></div>
+
+    <!-- Навигационное меню (Добавили новые ссылки) -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">☀️ Лагерь "Солнечный"</div>
+            <ul class="nav-links">
+                <li><a href="#home">🏠 Главная</a></li>
+                <li><a href="#about">🌳 О лагере</a></li>
+                <li><a href="#shifts">🗓️ Смены</a></li>
+                <li><a href="#events">🎉 Мероприятия</a></li>
+                <li><a href="#trips">🚌 Экскурсии</a></li>
+                <li><a href="#gallery">📸 Галерея</a></li>
+                <li><a href="#contacts">✉️ Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Главный экран -->
+    <section id="home" class="hero">
+        <h1 class="bouncy-title">
+            <span>Д</span><span>е</span><span>т</span><span>с</span><span>к</span><span>и</span><span>й</span> 
+            <span>л</span><span>а</span><span>г</span><span>е</span><span>р</span><span>ь</span>
+            <br>
+            <span>"</span><span>С</span><span>о</span><span>л</span><span>н</span><span>е</span><span>ч</span><span>н</span><span>ы</span><span>й</span><span>"</span>
+        </h1>
+        <p>Территория счастливого детства, новых друзей и ярких эмоций!</p>
+        
+        <div class="characters">
+            <div class="character tiger">🐯</div>
+            <div class="character sun">☀️</div>
+            <div class="character bear">🐻</div>
+        </div>
+
+        <img src="./images/hero-photo.jpg" alt="Территория лагеря" class="hero-img">
+    </section>
+
+    <!-- Блок О лагере -->
+    <section id="about" class="about">
+        <h2>🌳 О нашем лагере</h2>
+        <p>Детский оздоровительный лагерь «Солнечный» — это идеальное место для отдыха и всестороннего развития вашего ребенка. Мы находимся в живописном экологически чистом районе, окруженном лесом. В лагере созданы все условия для активного отдыха: оборудованные спортивные площадки, бассейн, творческие мастерские и уютные жилые корпуса. Каждую смену наши опытные педагоги и вожатые готовят для детей уникальную развлекательную программу.</p>
+    </section>
+
+    <!-- Смены -->
+    <section id="shifts" class="shifts-section">
+        <h2>🗓️ Наши смены</h2>
+        <div class="cards-grid">
+            <div class="card">
+                <h3>1 смена</h3>
+                <p><strong>«Здравствуй, лето!»</strong></p>
+                <p>1 июня — 21 июня</p>
+                <p>Знакомство, игры на сплочение, открытие лагеря и первые творческие конкурсы.</p>
+            </div>
+            <div class="card">
+                <h3>2 смена</h3>
+                <p><strong>«Время приключений»</strong></p>
+                <p>25 июня — 15 июля</p>
+                <p>Туристические квесты, спортивные турниры, походы и вечерние костры.</p>
+            </div>
+            <div class="card">
+                <h3>3 смена</h3>
+                <p><strong>«Звездный час»</strong></p>
+                <p>19 июля — 8 августа</p>
+                <p>Раскрытие талантов: театральные постановки, музыкальные шоу и гала-концерт.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- НОВЫЙ БЛОК: Мероприятия -->
+    <section id="events" class="events-section">
+        <h2>🎉 Мероприятия</h2>
+        <div class="cards-grid">
+<div class="card">
+                <h3>🎨 День Нептуна</h3>
+                <p>Веселые водные эстафеты, обливание водой и поиск сокровищ на дне бассейна!</p>
+            </div>
+            <div class="card">
+                <h3>🎤 Голос Лагеря</h3>
+                <p>Музыкальный конкурс, где каждый отряд готовит яркий номер и защищает честь своего корпуса.</p>
+            </div>
+            <div class="card">
+                <h3>🕵️ Ночной квест</h3>
+                <p>Таинственное приключение по территории лагеря с фонариками и поиском зашифрованных подсказок.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- НОВЫЙ БЛОК: Экскурсии -->
+    <section id="trips" class="trips-section">
+        <h2>🚌 Экскурсии</h2>
+        <div class="cards-grid">
+            <div class="card">
+                <h3>🏛️ Городской музей</h3>
+                <p>Познавательная поездка в краеведческий музей. Дети узнают историю родного края.</p>
+            </div>
+            <div class="card">
+                <h3>🌲 Поход в лес</h3>
+                <p>Однодневный поход с палатками, песнями под гитару и настоящей походной кашей.</p>
+            </div>
+            <div class="card">
+                <h3>🎬 Кинотеатр</h3>
+                <p>Совместный просмотр нового мультфильма с огромным ведром попкорна.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Галерея -->
+    <section id="gallery" class="gallery-section">
+        <h2>📸 Жизнь в лагере</h2>
+        <div class="gallery-grid">
+            <img src="./images/photo1.jpg" alt="Отряд на прогулке">
+            <img src="./images/photo2.jpg" alt="Творческий мастер-класс">
+            <img src="./images/photo3.jpg" alt="Спортивные соревнования">
+            <img src="./images/photo4.jpg" alt="Вечернее мероприятие">
+        </div>
+    </section>
+
+    <!-- Отзывы -->
+    <section id="reviews" class="reviews-section">
+        <h2>⭐ Отзывы родителей</h2>
+        <div class="cards-grid">
+            <div class="card review-card">
+                <p>«Сын вернулся из лагеря в полном восторге! Каждый день новые эмоции и мероприятия. Огромное спасибо вожатым за заботу!»</p>
+                <p class="author">— Мария, мама Артема</p>
+            </div>
+            <div class="card review-card">
+                <p>«Дочь ездит в "Солнечный" уже третий год подряд. Питание отличное, дети всегда под присмотром, а программа очень насыщенная.»</p>
+                <p class="author">— Ольга, мама Софии</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section id="contacts" class="contact-section">
+        <h2>✉️ Остались вопросы?</h2>
+        <p style="text-align: center; margin-bottom: 20px; font-size: 1.2rem;">Оставьте заявку на путевку или задайте вопрос администрации лагеря.</p>
+        <form id="contactForm">
+            <div class="form-group">
+                <label for="name">Ваше имя:</label>
+                <input type="text" id="name" required placeholder="Как вас зовут?">
+            </div>
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" required placeholder="example@mail.ru">
+            </div>
+            <div class="form-group">
+                <label for="message">Вопрос:</label>
+                <textarea id="message" rows="4" required placeholder="Напишите ваш вопрос..."></textarea>
+            </div>
+            <button type="submit">Отправить заявку 🚀</button>
+        </form>
+    </section>
+
+   <!-- Футер -->
+<footer>
+    <div class="footer-content">
+        <p>&copy; 2026 ДОЛ "Солнечный". Все права защищены.</p>
+        <p>Телефон: <a href="tel:+79991234567">+7 (999) 123-45-67</a></p>
+        <p>Email: <a href="mailto:info@solnechny-camp.ru">info@solnechny-camp.ru</a></p>
+       <div class="social-links">
+    <!-- Вставьте ссылку на ваш профиль ВК вместо https://vk.com/id123456789 -->
+    <a href="<div class="social-links">
+    <!-- Вставьте ссылку на ваш профиль ВК вместо https://vk.com/id123456789 -->
+    <a href="https://vk.ru/id734076461" target="_blank">Моя страница ВКонтакте</a>
+    
+    <!-- Вставьте ссылку на ваш профиль МАКС вместо https://max.ru/u/123456789 -->
+    <a href="https://max.ru/u/f9LHodD0cOJW2duyZea46YBlaoY8i8yqd6ZizQdmLhVcqiKgB1cc7xsgpn4" target="_blank">Моя страница в МАКС</a>
+</div>
+           </div>
+</footer>
